@@ -1,0 +1,114 @@
+{
+ "machine": {
+  "model": "Mac17,14",
+  "cpu": "Apple M5 Max",
+  "cores": 18,
+  "cores_level0": 6,
+  "cores_level1": 12,
+  "memory_GiB": 36.0,
+  "os": "macOS 27.2.1"
+ },
+ "recorded": {
+  "forward_set": {
+   "problems": 6200,
+   "solutions_per_method": 31000,
+   "linear_systems_ie": 8200,
+   "ie_unknowns_median": 66,
+   "ie_unknowns_max": 2340,
+   "ie_cpu_s_total": 1867.2,
+   "wh_cpu_s_total": 161.1,
+   "refined_subsolutions": 517,
+   "note": "CPU seconds stored per problem (fields cpu: integral equations incl. refinement, cpu2: Wiener-Hopf, 14 nodes, five angles)"
+  },
+  "learning_set_3_angles": {
+   "problems": 768,
+   "wall_s_total": 53.5,
+   "wall_s_per_problem_wh": 0.0228,
+   "wall_s_per_problem_with_second_method": 0.924,
+   "problems_with_second_method": 40,
+   "note": "wall seconds stored per problem (Wiener-Hopf with 14 and 26 nodes at three angles, models; plus the integral equations for the check problems), one process, one thread"
+  },
+  "earlier_test_set": {
+   "problems": 768,
+   "wall_s_total": 128.4,
+   "wall_s_per_problem_wh": 0.0488,
+   "wall_s_per_problem_with_second_method": 2.322,
+   "problems_with_second_method": 40,
+   "note": "wall seconds stored per problem (Wiener-Hopf with 14 and 26 nodes at three angles, models; plus the integral equations for the check problems), one process, one thread"
+  },
+  "metal_plates": {
+   "runs": 233,
+   "unknowns_max": 294144,
+   "unknowns_median": 48951,
+   "wall_s_total": 3306.6,
+   "wall_s_max": 439.86,
+   "gmres_products_total": 118610,
+   "note": "wall seconds stored per run (total_time_s incl. kernel tables); runs in two processes with two threads each"
+  },
+  "figure1_near_field": {
+   "points": 67440,
+   "nodes": 408,
+   "wall_s_total": 41.4
+  },
+  "figure2_current": {
+   "unknowns": 41184,
+   "wall_s": 2.54,
+   "gmres_products": 400
+  }
+ },
+ "sampled": {
+  "learning_set_10_angles": {
+   "sample": 100,
+   "s_per_problem": 0.005,
+   "what": "Wiener-Hopf, 26 nodes, 10 angles x 25 directions"
+  },
+  "test_set": {
+   "sample": 100,
+   "s_per_problem": 0.018,
+   "what": "Wiener-Hopf with 26 and 60 nodes, 3 angles x 25 directions"
+  },
+  "metal_scan": {
+   "sample": 160,
+   "s_per_problem": 0.0012,
+   "what": "Wiener-Hopf, 26 nodes, 46 angles x 25 directions (one width, one case)"
+  },
+  "two_fold": {
+   "sample": 200,
+   "s_per_problem": 0.0039,
+   "what": "Wiener-Hopf, 26 nodes, 4 angles, transmitted direction"
+  },
+  "systematic_scan": {
+   "sample": 200,
+   "s_per_problem": 0.0084,
+   "what": "Wiener-Hopf, 40 nodes, 4 angles, transmitted direction"
+  },
+  "second_method_far_field": {
+   "sample": 10,
+   "s_per_problem": 0.0437,
+   "what": "integral equations, 3 angles x 25 directions"
+  },
+  "resistive_plates": {
+   "sample": 3,
+   "s_per_problem": 1.7395,
+   "s_each": [
+    0.6,
+    1.5,
+    3.12
+   ],
+   "what": "second 3D code, resistive square a = 2, 3, 4, meshes 40 and 80 cells/wavelength, extrapolation",
+   "unknowns_fine_mesh_a4": 204160
+  },
+  "metal_squares_second_code": {
+   "sample": 1,
+   "s_per_problem": 0.7722,
+   "what": "second 3D code, metal square a = 2, meshes 20 and 40 cells/wavelength"
+  },
+  "resistive_mesh_check": {
+   "sample": 1,
+   "s_per_problem": 3.8762,
+   "what": "second 3D code, a = 2, meshes 80 and 160 cells/wavelength",
+   "unknowns_fine_mesh": 204160
+  }
+ },
+ "sampled_note": "Measured when this archive was prepared with the code of this archive, one process, one thread, other jobs running on the computer."
+}

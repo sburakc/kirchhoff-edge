@@ -1,0 +1,1913 @@
+{
+ "note": "Thresholds of the earlier test, learned from the learning set at phi0 = 45, 60, 90 deg and frozen before the earlier test set was solved. SHA-256 of the original file: 0c1472bf22c37be00d65904feab7da68de5ccf71b26c103f4f885c94a71ba851",
+ "thresholds": [
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -60,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 3.269507026835606,
+   "learning_cases": 466,
+   "learning_failures": 15
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -55,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.6140533190723705,
+   "learning_cases": 522,
+   "learning_failures": 17
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -50,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 6.294849543635237,
+   "learning_cases": 296,
+   "learning_failures": 8
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -45,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 6.802742467892199,
+   "learning_cases": 277,
+   "learning_failures": 7
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -40,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 6.353866167569449,
+   "learning_cases": 294,
+   "learning_failures": 8
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 11.674364336169575,
+   "learning_cases": 140,
+   "learning_failures": 2
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 11.915147547779998,
+   "learning_cases": 135,
+   "learning_failures": 2
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 8.636025652003989,
+   "learning_cases": 216,
+   "learning_failures": 5
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.000272892978881,
+   "learning_cases": 266,
+   "learning_failures": 7
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 6.87006938911226,
+   "learning_cases": 272,
+   "learning_failures": 7
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.565948903659502,
+   "learning_cases": 250,
+   "learning_failures": 6
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": -5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.4097275237393285,
+   "learning_cases": 336,
+   "learning_failures": 10
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 0,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.719540643246109,
+   "learning_cases": 319,
+   "learning_failures": 9
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.510280150188273,
+   "learning_cases": 383,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.800118516839678,
+   "learning_cases": 368,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.041173354956885,
+   "learning_cases": 353,
+   "learning_failures": 10
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.127183933109626,
+   "learning_cases": 400,
+   "learning_failures": 12
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.126107173581944,
+   "learning_cases": 401,
+   "learning_failures": 12
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.510280150188273,
+   "learning_cases": 383,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.077641238457834,
+   "learning_cases": 408,
+   "learning_failures": 12
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 40,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.661197001959082,
+   "learning_cases": 435,
+   "learning_failures": 14
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 45,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.268625355542646,
+   "learning_cases": 396,
+   "learning_failures": 12
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 50,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.9171357807597555,
+   "learning_cases": 419,
+   "learning_failures": 13
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 55,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.6080837142278264,
+   "learning_cases": 442,
+   "learning_failures": 14
+  },
+  {
+   "form": "PO",
+   "integral": "Kirchhoff",
+   "delta_deg": 60,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.0241957094552125,
+   "learning_cases": 410,
+   "learning_failures": 13
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -60,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.2099487212243383,
+   "learning_cases": 568,
+   "learning_failures": 19
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -55,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 1.7536397639365726,
+   "learning_cases": 625,
+   "learning_failures": 22
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -50,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 4.623177312418592,
+   "learning_cases": 376,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -45,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 4.749545251443262,
+   "learning_cases": 370,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -40,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 4.580736869466559,
+   "learning_cases": 379,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.952352712678409,
+   "learning_cases": 235,
+   "learning_failures": 6
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.856026432428723,
+   "learning_cases": 238,
+   "learning_failures": 6
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.719540643246109,
+   "learning_cases": 319,
+   "learning_failures": 9
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.6289564261554395,
+   "learning_cases": 375,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.653714494493441,
+   "learning_cases": 438,
+   "learning_failures": 14
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.3810494097389237,
+   "learning_cases": 547,
+   "learning_failures": 18
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": -5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2103013002898355,
+   "learning_cases": 567,
+   "learning_failures": 19
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 0,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.166643894226055,
+   "learning_cases": 572,
+   "learning_failures": 19
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2103013002898355,
+   "learning_cases": 567,
+   "learning_failures": 19
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2103013002898355,
+   "learning_cases": 567,
+   "learning_failures": 19
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.326865536781257,
+   "learning_cases": 551,
+   "learning_failures": 18
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.4903052267092454,
+   "learning_cases": 536,
+   "learning_failures": 18
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.8293764964175443,
+   "learning_cases": 501,
+   "learning_failures": 16
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.2064056130558587,
+   "learning_cases": 469,
+   "learning_failures": 15
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.864258781642386,
+   "learning_cases": 421,
+   "learning_failures": 13
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 40,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.906058940860549,
+   "learning_cases": 361,
+   "learning_failures": 11
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 45,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.901653256264217,
+   "learning_cases": 314,
+   "learning_failures": 9
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 50,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 6.441623431184752,
+   "learning_cases": 293,
+   "learning_failures": 8
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 55,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.6032479074854145,
+   "learning_cases": 248,
+   "learning_failures": 6
+  },
+  {
+   "form": "PO",
+   "integral": "corrected",
+   "delta_deg": 60,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 9.70732890148651,
+   "learning_cases": 187,
+   "learning_failures": 4
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -60,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 3.312632802727387,
+   "learning_cases": 464,
+   "learning_failures": 15
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -55,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.7814055914255476,
+   "learning_cases": 508,
+   "learning_failures": 17
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -50,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 5.586681503218762,
+   "learning_cases": 327,
+   "learning_failures": 9
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -45,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 6.9122653538151875,
+   "learning_cases": 271,
+   "learning_failures": 7
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -40,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 6.802742467892199,
+   "learning_cases": 277,
+   "learning_failures": 7
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 10.938229951209497,
+   "learning_cases": 156,
+   "learning_failures": 3
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 12.074370236229846,
+   "learning_cases": 129,
+   "learning_failures": 2
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 9.012692543567507,
+   "learning_cases": 205,
+   "learning_failures": 4
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.000272892978881,
+   "learning_cases": 266,
+   "learning_failures": 7
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 6.597423616194166,
+   "learning_cases": 287,
+   "learning_failures": 8
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.607856705708813,
+   "learning_cases": 247,
+   "learning_failures": 6
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": -5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 6.106776704443979,
+   "learning_cases": 305,
+   "learning_failures": 8
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 0,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.719540643246109,
+   "learning_cases": 319,
+   "learning_failures": 9
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.623177312418592,
+   "learning_cases": 376,
+   "learning_failures": 11
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.3898652996350345,
+   "learning_cases": 337,
+   "learning_failures": 10
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.961300616760724,
+   "learning_cases": 358,
+   "learning_failures": 10
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.280857462742852,
+   "learning_cases": 394,
+   "learning_failures": 12
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.335392492684688,
+   "learning_cases": 392,
+   "learning_failures": 12
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.486437439503781,
+   "learning_cases": 384,
+   "learning_failures": 11
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.112707175735226,
+   "learning_cases": 404,
+   "learning_failures": 12
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 40,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.6607367660748733,
+   "learning_cases": 436,
+   "learning_failures": 14
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 45,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.229228906379612,
+   "learning_cases": 397,
+   "learning_failures": 12
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 50,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.864258781642386,
+   "learning_cases": 421,
+   "learning_failures": 13
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 55,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.626168984034868,
+   "learning_cases": 441,
+   "learning_failures": 14
+  },
+  {
+   "form": "RS",
+   "integral": "Kirchhoff",
+   "delta_deg": 60,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.653714494493441,
+   "learning_cases": 438,
+   "learning_failures": 14
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -60,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.8293764964175443,
+   "learning_cases": 501,
+   "learning_failures": 16
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -55,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.166643894226055,
+   "learning_cases": 572,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -50,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 4.361185823690893,
+   "learning_cases": 390,
+   "learning_failures": 12
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -45,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 5.4097275237393285,
+   "learning_cases": 336,
+   "learning_failures": 10
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -40,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 5.487241458932459,
+   "learning_cases": 330,
+   "learning_failures": 9
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.694949071219629,
+   "learning_cases": 245,
+   "learning_failures": 6
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 9.70732890148651,
+   "learning_cases": 187,
+   "learning_failures": 4
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 7.301206290882663,
+   "learning_cases": 256,
+   "learning_failures": 6
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.1948628200035545,
+   "learning_cases": 347,
+   "learning_failures": 10
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.9368854268186566,
+   "learning_cases": 417,
+   "learning_failures": 13
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.7814055914255476,
+   "learning_cases": 508,
+   "learning_failures": 17
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": -5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.326865536781257,
+   "learning_cases": 551,
+   "learning_failures": 18
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 0,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.166643894226055,
+   "learning_cases": 572,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2153950853642885,
+   "learning_cases": 565,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.0102222901430418,
+   "learning_cases": 590,
+   "learning_failures": 20
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.054649771965209,
+   "learning_cases": 584,
+   "learning_failures": 20
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 1.7918473107804986,
+   "learning_cases": 617,
+   "learning_failures": 21
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 1.8881528876574785,
+   "learning_cases": 608,
+   "learning_failures": 21
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.3232972094501303,
+   "learning_cases": 552,
+   "learning_failures": 18
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.23954101725147,
+   "learning_cases": 561,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 40,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2860057561895086,
+   "learning_cases": 557,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 45,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.1881266934161876,
+   "learning_cases": 569,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 50,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.1881266934161876,
+   "learning_cases": 569,
+   "learning_failures": 19
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 55,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.404402929070669,
+   "learning_cases": 543,
+   "learning_failures": 18
+  },
+  {
+   "form": "RS",
+   "integral": "corrected",
+   "delta_deg": 60,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.8758588951387414,
+   "learning_cases": 497,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -60,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.63198291106815,
+   "learning_cases": 519,
+   "learning_failures": 17
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -55,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 2.536280925678089,
+   "learning_cases": 530,
+   "learning_failures": 18
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -50,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 4.733588454409236,
+   "learning_cases": 372,
+   "learning_failures": 11
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -45,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 4.975897765671491,
+   "learning_cases": 356,
+   "learning_failures": 10
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -40,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 5.088640252862829,
+   "learning_cases": 350,
+   "learning_failures": 10
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 8.905319903226431,
+   "learning_cases": 208,
+   "learning_failures": 5
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 11.674364336169575,
+   "learning_cases": 140,
+   "learning_failures": 2
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 8.636025652003989,
+   "learning_cases": 216,
+   "learning_failures": 5
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.814623677411152,
+   "learning_cases": 316,
+   "learning_failures": 9
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 6.186688302102462,
+   "learning_cases": 301,
+   "learning_failures": 8
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.8172475067624467,
+   "learning_cases": 425,
+   "learning_failures": 13
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": -5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.963457737517851,
+   "learning_cases": 357,
+   "learning_failures": 10
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 0,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.719540643246109,
+   "learning_cases": 319,
+   "learning_failures": 9
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.10003420324509,
+   "learning_cases": 405,
+   "learning_failures": 12
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.4631479173097275,
+   "learning_cases": 538,
+   "learning_failures": 18
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.011179654108322,
+   "learning_cases": 354,
+   "learning_failures": 10
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.093907422659038,
+   "learning_cases": 407,
+   "learning_failures": 12
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.4701054108359854,
+   "learning_cases": 452,
+   "learning_failures": 14
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.486437439503781,
+   "learning_cases": 384,
+   "learning_failures": 11
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.9815062345517362,
+   "learning_cases": 412,
+   "learning_failures": 13
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 40,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.6080837142278264,
+   "learning_cases": 442,
+   "learning_failures": 14
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 45,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.127183933109626,
+   "learning_cases": 400,
+   "learning_failures": 12
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 50,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.864258781642386,
+   "learning_cases": 421,
+   "learning_failures": 13
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 55,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.6080837142278264,
+   "learning_cases": 442,
+   "learning_failures": 14
+  },
+  {
+   "form": "FK",
+   "integral": "Kirchhoff",
+   "delta_deg": 60,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.0241957094552125,
+   "learning_cases": 410,
+   "learning_failures": 13
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -60,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 1.5199271944990034,
+   "learning_cases": 661,
+   "learning_failures": 23
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -55,
+   "phi0_deg_used": [
+    90
+   ],
+   "threshold": 1.4166112732877565,
+   "learning_cases": 679,
+   "learning_failures": 24
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -50,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 3.0711100339413524,
+   "learning_cases": 482,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -45,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 3.056548206791022,
+   "learning_cases": 484,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -40,
+   "phi0_deg_used": [
+    90,
+    60
+   ],
+   "threshold": 3.056548206791022,
+   "learning_cases": 484,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.487241458932459,
+   "learning_cases": 330,
+   "learning_failures": 9
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 5.4097275237393285,
+   "learning_cases": 336,
+   "learning_failures": 10
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.963457737517851,
+   "learning_cases": 357,
+   "learning_failures": 10
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 4.800118516839678,
+   "learning_cases": 368,
+   "learning_failures": 11
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.0711100339413524,
+   "learning_cases": 482,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.4136045929817223,
+   "learning_cases": 542,
+   "learning_failures": 18
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": -5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2153950853642885,
+   "learning_cases": 565,
+   "learning_failures": 19
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 0,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.166643894226055,
+   "learning_cases": 572,
+   "learning_failures": 19
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 5,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.2153950853642885,
+   "learning_cases": 565,
+   "learning_failures": 19
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 10,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 1.962514461003168,
+   "learning_cases": 596,
+   "learning_failures": 20
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 15,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 1.7918473107804986,
+   "learning_cases": 617,
+   "learning_failures": 21
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 20,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.7555275133890094,
+   "learning_cases": 509,
+   "learning_failures": 17
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 25,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.5248764119196436,
+   "learning_cases": 532,
+   "learning_failures": 18
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 30,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.428592628307975,
+   "learning_cases": 541,
+   "learning_failures": 18
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 35,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.63198291106815,
+   "learning_cases": 519,
+   "learning_failures": 17
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 40,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.022321734709855,
+   "learning_cases": 486,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 45,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 2.9494801062727056,
+   "learning_cases": 492,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 50,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.056548206791022,
+   "learning_cases": 484,
+   "learning_failures": 16
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 55,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.3415026786808752,
+   "learning_cases": 460,
+   "learning_failures": 15
+  },
+  {
+   "form": "FK",
+   "integral": "corrected",
+   "delta_deg": 60,
+   "phi0_deg_used": [
+    90,
+    60,
+    45
+   ],
+   "threshold": 3.5734886460903335,
+   "learning_cases": 444,
+   "learning_failures": 14
+  }
+ ]
+}

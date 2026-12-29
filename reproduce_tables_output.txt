@@ -1,0 +1,236 @@
+Reproduction of the numbers of the article from data/ (edge_displacement 1.0.0)
+
+--- Section 3: closed-form displacement and bound
+PASS Eq. (14): d = +-j lambda/(4 pi sin^2 phi0), upper sign E           printed exact          found 2.2e-16
+PASS Sec. 3.1: P = 2/pi for sin(theta) = 1 at normal incidence          printed 0.6366         found 0.636620
+PASS Eq. (29): eps ka for R_e = Z0/2, (4/pi - 1) j                      printed 0.273          found 0.27324
+PASS Sec. 3.4: kd for Z = Z0 at normal incidence (imaginary part)       printed -0.068         found -0.06831
+PASS Sec. 3.4: seven times smaller than for metal                       printed about 7        found 7.32
+PASS Sec. 3.4: the displacement vanishes for sin(theta)                 printed 1.341          found 1.34112
+PASS Eq. (26): correction below 5 % for w >= (normal incidence)         printed 3.2            found 3.183
+PASS Eq. (26): correction below 1 % for w >=                            printed 16             found 15.92
+PASS Eq. (27): 5 % at normal incidence for w =                          printed 6.4            found 6.366
+PASS Theorem: |d| <= lambda/(4 pi sin^2 phi0), 20000 random passive edges printed |d|/bound <= 1 found 1.000000
+PASS Eq. (30): integral form = P(pi/2, theta_E) + P(pi/2, theta_H) - 1 (quadrature, 4 sheets) printed equal          found 1.5e-12
+PASS Sec. 4.5: Re[P(theta_E) + P(theta_H) - 1] > 0 for passive resistive squares (20000 random) printed > 0            found 6.24e-04
+
+--- Section 2.3 and Table 2: exact calculations
+PASS Table 2: problems of the first set                                 printed 6200           found 6200
+PASS Sec. 2.3: resistive / impedance / metallic problems                printed 4000/2000/200  found 4000/2000/200
+PASS Sec. 2.3: widths of the first set between 0.5 and 20 lambda        printed [0.5, 20]      found [0.5004, 19.9850]
+PASS Sec. 2.3: median of the largest difference of each problem (rel. to w) printed 8e-9           found 8.138e-09
+PASS Sec. 2.3: 99 % of the problems below (rel. to w)                   printed 1.7e-6         found 1.650e-06
+PASS Sec. 2.3: 99th percentile is below 1.7e-6                          printed < 1.7e-6       found 1.650e-06
+PASS Sec. 2.3: largest difference of all (rel. to w)                    printed 8.7e-4         found 8.712e-04
+PASS Sec. 2.3: problems repeated with a finer discretization            printed 421            found 421
+PASS Sec. 2.3: it belongs to an almost lossless impedance strip         printed impedance strip found impedance strip, phase -89.1 deg
+PASS Sec. 2.3: learning set, |R_e/Z0|, |Z/Z0|, phase and width in range printed in range       found w 1.001-19.988
+PASS Sec. 2.3: test set, |R_e/Z0|, |Z/Z0|, phase and width in range     printed in range       found w 1.008-19.917
+PASS Sec. 2.3: first set, |R_e/Z0| in [0.02, 3], |Z/Z0| in [0.03, 30]   printed in range       found 0.020-2.998, 0.030-29.89
+PASS Sec. 2.3: problems repeated with the second method                 printed 80             found 80
+PASS Sec. 2.3: largest difference of the 80 problems (rel. to transmitted) printed 1.4e-6         found 1.420e-06
+PASS Sec. 2.3: 26 -> 60 Gauss nodes, test set, psi >= 10 deg            printed < 1e-10        found 8.9e-12
+PASS Table 2: learning set / test set problems                          printed 768/768        found 768/768
+PASS Table 2: metal, dense scan (widths x geometries x polarizations)   printed 3364           found 3364
+PASS Table 2: metal widths from 1 to 40 lambda                          printed [1, 40]        found [1.000, 40.000], 841 widths
+PASS Table 2: earlier test set problems                                 printed 768            found 768
+PASS Table 2: earlier test set, angles of incidence                     printed 45/60/90       found 45/60/90
+PASS Table 2: two-fold estimate, problems                               printed 16000          found 16000
+PASS Table 2: two-fold estimate, problems with a phase beyond +-70 deg  printed 2656           found 2656
+PASS Sec. 3.3: of these, phase within +-70 deg                          printed 12000          found 12000
+PASS Table 2: metallic plates (runs)                                    printed 233            found 233
+PASS Table 2: largest number of unknowns                                printed 294144         found 294144
+PASS Table 2: metallic plates include mesh refinement (12, 20, 24, 40, 48, 96 cells/lambda) printed refinement     found 12/20/24/40/48/96
+PASS Table 2: metallic squares, second code                             printed 30             found 30
+PASS Table 2: resistive plates (second code)                            printed 160            found 160
+PASS Table 2: four values of R_e                                        printed 4              found 4
+
+--- Section 3.3: total deviation and the two-fold estimate
+PASS Sec. 3.3: random cases with w >= 1, 45-90 deg, phase within +-70 deg printed 48000          found 48000
+PASS Sec. 3.3: deviation never larger than 1.8 times eq. (26)           printed < 1.8          found 1.7670
+PASS Sec. 3.3: twice eq. (26), eq. (27), is never exceeded              printed <= 2           found 1.7670
+     (phase 70-90 deg: 16000 cases, largest ratio 3.996, share above 2: 0.16 %)
+PASS Sec. 3.3: surface-wave strip, deviation |F/F_K - 1| (%)            printed 14             found 13.95
+PASS Sec. 3.3: eq. (27) for the same strip (%)                          printed 8.4            found 8.377
+PASS Sec. 3.3: test set, |delta| <= 30, displaced ends, median error (%) printed 0.41           found 0.4104
+PASS Sec. 3.3: same, first-order sum of the edge terms, median error (%) printed 0.46           found 0.4554
+PASS Sec. 3.3: systematic scan, phase within +-70 deg, largest factor   printed 1.9            found 1.867
+PASS Sec. 3.3: systematic scan, phase 80 deg, largest factor            printed 2.5            found 2.516
+
+--- Section 4.1 and Table 3: transmitted direction, w >= 1 lambda
+PASS Sec. 4.1 / Abstract: problems with w >= 1 lambda                   printed 5033           found 5033
+PASS Table 3, Metal: cases                                              printed 810            found 810
+PASS Table 3, Metal: median, Kirchhoff                                  printed 5.71           found 5.7094
+PASS Table 3, Metal: median, corrected                                  printed 0.42           found 0.4236
+PASS Table 3, Metal: 95th percentile, Kirchhoff                         printed 40.4           found 40.390
+PASS Table 3, Metal: 95th percentile, corrected                         printed 12.6           found 12.627
+PASS Table 3, Metal: worse                                              printed 0              found 0
+PASS Table 3, Resistive sheet: cases                                    printed 16240          found 16240
+PASS Table 3, Resistive sheet: median, Kirchhoff                        printed 3.31           found 3.3055
+PASS Table 3, Resistive sheet: median, corrected                        printed 0.20           found 0.2041
+PASS Table 3, Resistive sheet: 95th percentile, Kirchhoff               printed 27.4           found 27.405
+PASS Table 3, Resistive sheet: 95th percentile, corrected               printed 8.3            found 8.294
+PASS Table 3, Resistive sheet: worse                                    printed 62             found 62
+PASS Table 3, Impedance screen: cases                                   printed 8115           found 8115
+PASS Table 3, Impedance screen: median, Kirchhoff                       printed 3.95           found 3.9515
+PASS Table 3, Impedance screen: median, corrected                       printed 0.31           found 0.3133
+PASS Table 3, Impedance screen: 95th percentile, Kirchhoff              printed 31.7           found 31.725
+PASS Table 3, Impedance screen: 95th percentile, corrected              printed 9.7            found 9.739
+PASS Table 3, Impedance screen: worse                                   printed 62             found 62
+PASS Table 3, All: cases                                                printed 25165          found 25165
+PASS Table 3, All: median, Kirchhoff                                    printed 3.56           found 3.5635
+PASS Table 3, All: median, corrected                                    printed 0.24           found 0.2411
+PASS Table 3, All: 95th percentile, Kirchhoff                           printed 29.1           found 29.140
+PASS Table 3, All: 95th percentile, corrected                           printed 8.9            found 8.877
+PASS Table 3, All: worse                                                printed 124            found 124
+PASS Sec. 4.1: cases moved below the 5 % level                          printed 7562           found 7562
+PASS Sec. 4.1: cases moved above it                                     printed 23             found 23
+PASS Sec. 4.1: share of cases with a larger error (%)                   printed 0.5            found 0.493
+PASS Sec. 4.1: largest increase, Kirchhoff error (%)                    printed 9.1            found 9.090
+PASS Sec. 4.1: largest increase, corrected error (%)                    printed 19.5           found 19.541
+PASS Sec. 4.1: largest increase: H-polarized resistive strip, w = 2.1, R_e/Z0 = 0.02+0.33j printed strip H 2.1 0.02+0.33j found strip H 2.086 0.022+0.333j
+PASS Sec. 4.1: largest increase at phi0 = (deg)                         printed 45             found 45
+
+--- Section 4.2 and Figure 4: far field of the learning set at 45, 60 and 90 deg
+PASS Sec. 4.2: FK median error, main lobe, Kirchhoff (%)                printed 5.07           found 5.0674
+PASS Sec. 4.2: FK median error, main lobe, corrected (%)                printed 1.58           found 1.5802
+PASS Sec. 4.2: FK median error, first side lobe, Kirchhoff (%)          printed 3.12           found 3.1243
+PASS Sec. 4.2: FK median error, first side lobe, corrected (%)          printed 1.24           found 1.2366
+PASS Sec. 4.2: FK median error, second side lobe, Kirchhoff (%)         printed 1.95           found 1.9469
+PASS Sec. 4.2: FK median error, second side lobe, corrected (%)         printed 0.73           found 0.7272
+PASS Sec. 4.2: outside the main lobe, before the correction, smallest (FK) printed 1.49           found 1.4934
+PASS Sec. 4.2: outside the main lobe, before the correction, largest (RS) printed 1.84           found 1.8393
+PASS Sec. 4.2: the Fresnel-Kirchhoff form has the smallest one          printed FK             found FK
+PASS Sec. 4.2: median halved in >= 2 forms at every delta from -30 to 40 deg printed -30..40        found -30..40
+PASS Sec. 4.2: psi = 5 deg, FK median error, Kirchhoff (%)              printed 4.4            found 4.389
+PASS Sec. 4.2: psi = 5 deg, FK median error, corrected (%)              printed 3.8            found 3.812
+PASS Fig. 4(a): metallic slit, E polarization, w = 5.39                 printed 5.39           found 5.39
+PASS Sec. 4.2: Fig. 4(a), largest error |delta| <= 30, Kirchhoff (%)    printed 4.3            found 4.302
+PASS Sec. 4.2: Fig. 4(a), largest error |delta| <= 30, corrected (%)    printed 1.7            found 1.714
+PASS Fig. 4(a): same on the 0.1-deg grid, corrected (%)                 printed 1.7            found 1.732
+PASS Fig. 4(b): resistive slit, H, w = 3.65, R_e/Z0 = 0.52+0.96j        printed 3.65 0.52+0.96j found 3.65 0.52+0.96j
+PASS Sec. 4.2: minima of the exact patterns, highest (dB)               printed -28            found -27.99
+PASS Sec. 4.2: minima of the exact patterns, lowest (dB)                printed -35            found -34.78
+PASS Fig. 4: the exact field vanishes at delta = -60 deg (psi = 0)      printed 0              found 0.0e+00
+
+--- Section 4.3 and Figure 5: thresholds learned on the learning set, tested on the test set
+PASS Sec. 4.3: thresholds w*(delta) relearned = frozen file, Kirchhoff  printed identical      found identical
+PASS Sec. 4.3: thresholds w*(delta) relearned = frozen file, corrected  printed identical      found identical
+PASS Sec. 4.3 / Abstract: coverage, Kirchhoff (%)                       printed 43.9           found 43.920
+PASS Sec. 4.3 / Abstract: coverage, displaced edge (%)                  printed 65.1           found 65.144
+PASS Sec. 4.3: wrong declarations, Kirchhoff (%)                        printed 0.4            found 0.410
+PASS Sec. 4.3 / Abstract: wrong declarations, displaced edge (%)        printed 0.9            found 0.907
+PASS Sec. 4.3: one-sided 95 % limit (resampling of problems) (%)        printed 1.3            found 1.289
+PASS Sec. 4.3: share for metal (%)                                      printed 2.1            found 2.075
+PASS Sec. 4.3: share for resistive sheets (%)                           printed 0.3            found 0.322
+PASS Sec. 4.3: share for impedance screens (%)                          printed 0.3            found 0.324
+PASS Sec. 4.3: problems with |phase| > 70 deg and a surface-wave polarization printed 58             found 58
+PASS Sec. 4.3: share of wrong declarations in this group (%)            printed 1.2            found 1.207
+PASS Sec. 4.3: test problems with w >= 5.5 lambda                       printed 328            found 328
+PASS Sec. 4.3: of these, > 5 % at some angle within 30 deg, Kirchhoff   printed 21             found 21
+PASS Sec. 4.3: of these, > 5 % at some angle within 30 deg, displaced edge printed 5              found 5
+PASS Sec. 4.3: earlier test, coverage (%)                               printed 65.8           found 65.835
+PASS Sec. 4.3: earlier test, wrong declarations (%)                     printed 3.5            found 3.484
+     Fig. 5 thresholds w*(delta), |delta| <= 30 (lambda, unrounded): Kirchhoff: -30:11.7 -25:8.7 -20:5.8 -15:6.4 -10:7.8 -5:5.0 +0:6.3 +5:4.1 +10:2.6 +15:5.0 +20:4.1 +25:3.5 +30:4.5 | corrected: -30:6.4 -25:5.0 -20:4.8 -15:3.1 -10:2.4 -5:2.2 +0:2.2 +5:2.2 +10:2.0 +15:2.0 +20:2.8 +25:2.5 +30:2.4
+
+--- Section 4.4, Table 4 and Figure 6: safe widths
+PASS Table 4, metal, Kirchhoff, delta = -30                             printed 12.1           found 12.100
+PASS Table 4, metal, Kirchhoff, delta = -20                             printed 6.2            found 6.200
+PASS Table 4, metal, Kirchhoff, delta = -10                             printed 8.6            found 8.600
+PASS Table 4, metal, Kirchhoff, delta = +0                              printed 8.0            found 8.000
+PASS Table 4, metal, Kirchhoff, delta = +10                             printed 5.6            found 5.600
+PASS Table 4, metal, Kirchhoff, delta = +20                             printed 4.6            found 4.600
+PASS Table 4, metal, Kirchhoff, delta = +30                             printed 5.0            found 5.000
+PASS Table 4, metal, Corrected, delta = -30                             printed 8.5            found 8.500
+PASS Table 4, metal, Corrected, delta = -20                             printed 5.6            found 5.600
+PASS Table 4, metal, Corrected, delta = -10                             printed 3.3            found 3.300
+PASS Table 4, metal, Corrected, delta = +0                              printed 3.0            found 3.000
+PASS Table 4, metal, Corrected, delta = +10                             printed 2.7            found 2.700
+PASS Table 4, metal, Corrected, delta = +20                             printed 3.6            found 3.600
+PASS Table 4, metal, Corrected, delta = +30                             printed 3.2            found 3.200
+PASS Table 4, all edges, Kirchhoff, delta = -30                         printed 11.7           found 11.674
+PASS Table 4, all edges, Kirchhoff, delta = -20                         printed 5.9            found 5.815
+PASS Table 4, all edges, Kirchhoff, delta = -10                         printed 7.9            found 7.843
+PASS Table 4, all edges, Kirchhoff, delta = +0                          printed 6.3            found 6.295
+PASS Table 4, all edges, Kirchhoff, delta = +10                         printed 2.6            found 2.593
+PASS Table 4, all edges, Kirchhoff, delta = +20                         printed 4.1            found 4.094
+PASS Table 4, all edges, Kirchhoff, delta = +30                         printed 4.5            found 4.486
+PASS Table 4, all edges, corrected, delta = -30                         printed 6.4            found 6.354
+PASS Table 4, all edges, corrected, delta = -20                         printed 4.9            found 4.800
+PASS Table 4, all edges, corrected, delta = -10                         printed 2.5            found 2.414
+PASS Table 4, all edges, corrected, delta = +0                          printed 2.3            found 2.210
+PASS Table 4, all edges, corrected, delta = +10                         printed 2.0            found 1.963
+PASS Table 4, all edges, corrected, delta = +20                         printed 2.8            found 2.756
+PASS Table 4, all edges, corrected, delta = +30                         printed 2.5            found 2.429
+PASS Sec. 4.4: metal, displaced edge safe from -25 to 30 deg for w >=   printed 5.7            found 5.700
+PASS Sec. 4.4: largest metal thresholds at delta = -30 deg              printed -30            found -30, -30
+PASS Sec. 4.4: metal thresholds decrease again for delta < -35 deg      printed decrease       found 6.0 6.5 7.5 8.5 9.5 11.6 | 3.9 4.4 5.0 5.8 6.9 8.4
+PASS Sec. 4.4: Babinet, slit in one polarization = strip in the other (psi >= 10) printed identical      found E strip = H slit: True, E slit = H strip: True
+PASS Sec. 4.4: metal, phi0 >= 60 deg, |delta| <= 30, Kirchhoff          printed 6.0            found 6.000
+PASS Sec. 4.4: metal, phi0 >= 60 deg, |delta| <= 30, corrected          printed 3.2            found 3.200
+PASS Sec. 4.4: violations at the 45 intermediate angles, |delta| <= 30  printed 0              found 0
+PASS Sec. 4.4: violations outside, only Kirchhoff at -55 and -45 deg, below 5.03 % printed < 5.03         found Kirchhoff -55 deg: 5.023 Kirchhoff -45 deg: 5.005
+PASS Sec. 4.4: sheets and screens of the unknown-edge scan              printed 540            found 540
+PASS Sec. 4.4: unknown edge, errors above 12.1 and 8.5 lambda (%)       printed < 4.9          found Kirchhoff 4.76, corrected 4.82
+PASS Sec. 5: metal, psi 10-170 deg, w >= 7, phi0 >= 45 deg, calculated cases printed 12052          found 12052
+PASS Sec. 5: same, largest error with the displaced edge (%)            printed 5.8            found 5.759
+PASS Sec. 5: same, largest error without it (%)                         printed 8.4            found 8.364
+PASS Sec. 5: same, cases with a larger error of the displaced edge      printed 3              found 3
+PASS Sec. 5: same, largest increase (%)                                 printed < 0.25         found 0.241
+PASS Sec. 5: metal, phi0 = 30 deg, w = 10, H, |delta| <= 30, displaced (%) printed 8.4            found 8.377
+PASS Sec. 5: metal, phi0 = 30 deg, w = 10, H, |delta| <= 30, Kirchhoff (%) printed 12.4           found 12.418
+PASS Sec. 5: metal, phi0 = 30 deg, w = 10, H, psi 10-170 deg, displaced (%) printed 26             found 26.16
+PASS Sec. 5: 0.5 <= w < 1, median error with the displaced edge (%)     printed 5.7            found 5.711
+PASS Sec. 5: 0.5 <= w < 1, median error of the Kirchhoff integral (%)   printed 24.5           found 24.533
+PASS Sec. 5: surface-wave strip of Sec. 3.3, error of the displaced integral (%) printed 10             found 9.97
+PASS Sec. 5: metal, phi0 >= 30 deg, transmitted direction, Kirchhoff    printed 12.6           found 12.600
+PASS Sec. 5: metal, phi0 >= 30 deg, |delta| <= 30, Kirchhoff            printed 26.3           found 26.300
+PASS Sec. 5: metal, phi0 >= 30 deg, transmitted direction, displaced    printed 5.9            found 5.900
+PASS Sec. 5: metal, phi0 >= 30 deg, |delta| <= 30, displaced            printed 18.1           found 18.100
+PASS Sec. 5: metallic slit of 6 lambda is below the Kirchhoff threshold printed 8.0            found 8.000
+PASS Sec. 5: 6 lambda is above the displaced thresholds from -25 to 30 deg printed 6 >= max       found 5.7
+PASS Sec. 5: a metallic slit of 2 lambda needs an exact solution        printed 2 < min        found 2.7
+     Fig. 6(a) metal thresholds, all deviations: Kirchhoff: -60:6.0 -55:6.5 -50:7.5 -45:8.5 -40:9.5 -35:11.6 -30:12.1 -25:9.2 -20:6.2 -15:7.0 -10:8.6 -5:5.6 +0:8.0 +5:4.7 +10:5.6 +15:5.5 +20:4.6 +25:5.6 +30:5.0 +35:5.6 +40:5.1 +45:5.5 +50:5.2 +55:4.8 +60:5.1 | corrected: -60:3.9 -55:4.4 -50:5.0 -45:5.8 -40:6.9 -35:8.4 -30:8.5 -25:5.7 -20:5.6 -15:4.6 -10:3.3 -5:2.9 +0:3.0 +5:3.1 +10:2.7 +15:3.4 +20:3.6 +25:3.3 +30:3.2 +35:3.7 +40:3.7 +45:4.1 +50:3.8 +55:3.8 +60:4.2
+
+--- Section 4.5 and Figure 7: metallic and resistive plates
+PASS Sec. 4.5: metallic results used in the fit                         printed 99             found 99
+PASS Sec. 4.5: mean Im(eps ka), 2 <= a < 3, metal square                printed 0.009          found 0.00888
+PASS Sec. 4.5: mean Im(eps ka), 2 <= a < 3, metal E parallel long       printed -0.501         found -0.50057
+PASS Sec. 4.5: mean Im(eps ka), 2 <= a < 3, metal E perpendicular long  printed 0.507          found 0.50667
+PASS Sec. 4.5: fitted kd, E polarization (aperture sign, Re)            printed 0.004          found 0.00433
+PASS Sec. 4.5: fitted kd, H polarization (aperture sign, Re)            printed -0.003         found -0.00252
+PASS Sec. 4.5: fitted kd, E polarization (aperture sign, Im)            printed 0.499          found 0.49859
+PASS Sec. 4.5: fitted kd, H polarization (aperture sign, Im)            printed -0.499         found -0.49901
+PASS Sec. 4.5: two codes, metallic square, means over 1 lambda, 2 <= a < 5 printed 0.007          found 0.00653
+PASS Sec. 4.5: resistive square R_e = Z0/2, last wavelength, Re         printed 0.016          found 0.01568
+PASS Sec. 4.5: resistive square R_e = Z0/2, last wavelength, Im         printed 0.280          found 0.28011
+PASS Sec. 4.5: eq. (28) for the same, Re                                printed 0.008          found 0.00831
+PASS Sec. 4.5: eq. (28) for the same, Im                                printed 0.273          found 0.27324
+PASS Sec. 4.5: resistive cases                                          printed 8              found 8
+PASS Sec. 4.5: largest difference between mean and eq. (28)             printed 0.018          found 0.01773
+PASS Sec. 4.5: change below 0.008 with 80 and 160 cells per wavelength  printed < 0.008        found 0.0077
+PASS Sec. 4.5: metallic plates solved with cells per wavelength         printed 24/48          found 24/48
+PASS Sec. 4.5: resistive plates, coarse mesh (cells per wavelength; fine = 2x) printed 40             found 40
+PASS Sec. 4.5: mesh check, coarse mesh (cells per wavelength; fine = 2x) printed 80             found 80
+PASS Fig. 2: unknowns                                                   printed 41184          found 41184
+PASS Fig. 2: stored current gives the stored forward ratio of the 3 lambda square printed equal          found 0.0e+00
+PASS Sec. 2.2: current rises at the edges parallel to E^i by up to (dB) printed 15             found 15.01
+PASS Sec. 2.2: distance of the first current row from the perpendicular edges printed 1/48           found 1/48
+PASS Sec. 2.2: decrease at lambda/48 from the perpendicular edges, middle (dB) printed -9             found -8.91
+PASS Sec. 2.2: lowest value at lambda/48 from the perpendicular edges (dB) printed -11            found -10.93
+PASS Sec. 2.2: this lowest value lies near the corner                   printed near corner    found x = 0.031 lambda
+     Fig. 7 means over one wavelength (a0, computed Re, Im | eq. (28) Re, Im):
+       metal square                 2  +0.096 +0.009 | +0.066 +0.000
+       metal square                 3  +0.070 +0.005 | +0.047 +0.000
+       metal square                 4  +0.055 +0.004 | +0.036 +0.000
+       metal square                 5  +0.045 +0.003 | +0.029 +0.000
+       metal square                 6  +0.039 +0.002 | +0.025 +0.000
+       metal square                 7  +0.034 +0.002 | +0.021 +0.000
+       metal E_parallel_long        2  +0.052 -0.501 | +0.033 -0.500
+       metal E_parallel_long        3  +0.037 -0.501 | +0.023 -0.500
+       metal E_parallel_long        4  +0.029 -0.501 | +0.018 -0.500
+       metal E_perpendicular_long   2  +0.042 +0.507 | +0.033 +0.500
+       metal E_perpendicular_long   3  +0.031 +0.505 | +0.023 +0.500
+       metal E_perpendicular_long   4  +0.025 +0.504 | +0.018 +0.500
+
+201 of 201 checks PASS, 0 FAIL  (3.6 s)

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the article and this record."
+title: "Kirchhoff edge displacement: code and data for metallic, resistive and impedance edges"
+type: dataset
+authors:
+  - family-names: "Celik"
+    given-names: "Suleyman Burak"
+    orcid: "https://orcid.org/0000-0001-9081-1146"
+    affiliation: "Secretariat of Defence Industries (SSB)"
+version: "1.0.0"
+doi: 10.5281/zenodo.25743291
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A small numpy module that gives the complex displacement d of the ends of a Kirchhoff diffraction integral for thin metallic, resistive and impedance edges, both polarizations and oblique incidence, the corrected far field, the bound |d| <= lambda/(4 pi sin^2 phi0) and the two-fold error estimate; two independent exact solvers of slits and strips (two-edge Wiener-Hopf technique and integral equations); the exact fields of 6200 + 768 + 768 + 768 random slit and strip problems, the frozen reliability thresholds, the dense scan of metallic slits and strips, 64 000 cases of the two-fold estimate and three-dimensional results for metallic and resistive plates; a script that recomputes the tables and numbers of the article and compares them with the printed values. The scripts were written with the assistance of AI tools and checked by the author's verification protocol. The article contains the AI use statement."
+keywords:
+  - Kirchhoff diffraction
+  - edge diffraction
+  - impedance surface
+  - resistive sheet
+  - slit
+  - Wiener-Hopf technique
+references:
+  - type: article
+    title: "When is Kirchhoff diffraction reliable at metallic, resistive and impedance edges? A one-line correction"
+    authors:
+      - family-names: "Celik"
+        given-names: "Suleyman Burak"
+    year: 2026
